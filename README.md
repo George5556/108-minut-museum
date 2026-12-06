@@ -42,7 +42,7 @@
 
 Сборка Windows: `Museum → Build Windows`, результат в `Builds/Windows/108_minut.exe`.
 
-Готовый архив: [Releases](https://github.com/george5556/108-minut-museum/releases/latest).
+Готовый архив: [Releases](https://github.com/George5556/108-minut-museum/releases/latest).
 
 ## Скриншоты
 
