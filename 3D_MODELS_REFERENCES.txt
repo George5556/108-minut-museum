@@ -1,0 +1,227 @@
+====================================================================
+ВИРТУАЛЬНЫЙ МУЗЕЙ КОСМОНАВТИКИ «108 МИНУТ» — 3D-МОДЕЛИ И РЕФЕРЕНСЫ
+Проект: C:\Users\Letre\testing_shaba
+Дата: 04.12.2026
+====================================================================
+
+ВАЖНО ПРО ОЦЕНКУ
+--------------------------------------------------------------------
+По заданию КБХА готовая 3D-модель экспоната даёт максимум 2 из 4 баллов
+за модель (50% от средней оценки экспертов). Поэтому три обязательных
+экспоната — «Восток», РД-0109 и СК-1 — мы делаем сами в Blender.
+Готовые модели ниже можно использовать:
+  • как референс формы, пропорций и деталей;
+  • для окружения зала (ящики, кабели, мебель, техника на заднем плане);
+  • для временных блок-аутов и проверки масштаба.
+Нельзя выдавать готовую модель за свою финальную модель экспоната.
+
+
+1. НАШИ СОБСТВЕННЫЕ МОДЕЛИ (УЖЕ СОЗДАНЫ)
+--------------------------------------------------------------------
+Blender-файл:
+  C:\Users\Letre\testing_shaba\Blender\MuseumAssets.blend
+
+Экспортированные FBX для Unity:
+  C:\Users\Letre\testing_shaba\Assets\_Project\Art\Blender\SM_Vostok.fbx
+  C:\Users\Letre\testing_shaba\Assets\_Project\Art\Blender\SM_RD0109_Engine.fbx
+  C:\Users\Letre\testing_shaba\Assets\_Project\Art\Blender\SM_SK1.fbx
+  C:\Users\Letre\testing_shaba\Assets\_Project\Art\Blender\SM_Guide_Iskra.fbx
+
+Что внутри:
+  • SM_Vostok — сфера 2,3 м, люк, иллюминаторы, теплозащита, антенны,
+    внутренняя кабина с креслом, панелью и кнопкой.
+  • SM_RD0109_Engine — однокамерный ЖРД с ТНА, газогенератором,
+    четырьмя рулевыми соплами, трубопроводами, клапаном и пультом.
+  • SM_SK1 — скафандр СК-1 на стенде: оранжевый чехол, шлем, визор,
+    шланг, манометр, табличка «СССР».
+  • SM_Guide_Iskra — голограмма-гид: голова, кольцо, корпус, руки,
+    базовая платформа.
+
+Исходники и скрипты:
+  C:\Users\Letre\testing_shaba\Blender\museum_lib.py
+  C:\Users\Letre\testing_shaba\Blender\setup_blender.py
+
+
+2. ОТКРЫТЫЕ 3D-МОДЕЛИ: КОСМИЧЕСКАЯ ТЕХНИКА
+--------------------------------------------------------------------
+2.1. NASA 3D Resources
+  Ссылка: https://science.nasa.gov/3d-resources/
+  Что внутри: официальные 3D-модели NASA — МКС, Hubble, Earth, Moon,
+  Apollo LM, Space Shuttle, Saturn V и другие. Форматы: GLB/GLTF, OBJ,
+  иногда FBX. Лицензия: public domain (проверять каждый файл; логотипы
+  NASA и сторонние материалы могут быть исключены).
+  Как использовать: окружение, Земля, Луна, МКС, фоновые аппараты.
+  В Unity 2021.3 нативно импортируется FBX/OBJ; для GLB нужен glTFast.
+
+2.2. Smithsonian 3D
+  Ссылка: https://3d.si.edu/
+  Что внутри: оцифрованные экспонаты Smithsonian, в том числе Apollo 11
+  «Columbia», авиатехника, скафандры. Лицензия: CC0 для большинства
+  моделей (проверять карточку каждой модели).
+  Как использовать: референс скафандров и капсул, возможно окружение.
+
+2.3. Sketchfab — «Восток-1» (Astro catman K)
+  Ссылка: https://sketchfab.com/3d-models/vostok-1-3acfcc0b77244f2b95a0576da104d8bc
+  Что внутри: модель спускаемого аппарата «Восток-1»; удобна для
+  сравнения силуэта, люка, иллюминаторов и теплозащиты.
+  Лицензия: указана на странице модели — ОБЯЗАТЕЛЬНО проверить перед
+  скачиванием. Не использовать как финальную модель экспоната.
+
+2.4. Sketchfab — «Восток-1» (tashtego)
+  Ссылка: https://sketchfab.com/3d-models/vostok-1-6dfff011b8df4b0891366aab8b6b0349
+  Что внутри: альтернативная модель «Востока»; полезна для сверки
+  пропорций и детализации. Лицензия: проверить на странице.
+
+2.5. Sketchfab — РН Р-7 + «Восток-1»
+  Ссылка: https://sketchfab.com/3d-models/r-7-rocket-and-vostok-1-spaceship-d97adb61f2e9455e9f55107e376b8a12
+  Что внутри: ракета-носитель Р-7 и корабль «Восток-1»; хороший
+  референс для входной зоны и плакатов. Лицензия: проверить.
+
+2.6. Sketchfab — «Луноход-1» (sheffrator)
+  Ссылка: https://sketchfab.com/3d-models/lunokhod-1-3f5a5f02ad53447b9dff335e42d2469c
+  Что внутри: модель «Лунохода-1»; колёса, корпус, солнечная батарея,
+  антенны. Лицензия: проверить на странице.
+
+2.7. SpaceRadar — «Луноход-1» (MIT)
+  Ссылка: https://models.spaceradar.ai/lunokhod-1
+  Что внутри: упрощённая модель «Лунохода-1» с лицензией MIT; удобна
+  для блок-аута и проверки масштаба. Для финального героя нужна своя
+  детализация колёс и грунтозаборника.
+
+2.8. Sketchfab — поиск моделей станции «Мир»
+  Ссылка: https://sketchfab.com/search?q=mir+space+station&type=models&licenses=cc-by
+  Что внутри: подборка моделей орбитальной станции «Мир» с фильтром
+  CC-BY. Проверять каждую модель: масштаб, топологию, лицензию.
+  Использовать для референса или фонового объекта, не как экспонат.
+
+2.9. Sketchfab — поиск моделей «Буран»
+  Ссылка: https://sketchfab.com/search?q=buran&type=models&licenses=cc-by
+  Что внутри: модели орбитального корабля «Буран»; полезны для
+  внешнего вида и плитки. Лицензия: проверять каждую.
+
+2.10. Sketchfab — поиск моделей РД-170 / РД-180
+  Ссылка: https://sketchfab.com/search?q=rd-170&type=models&licenses=cc-by
+  Что внутри: редкие модели мощных ЖРД. Помнить: РД-170/171/180/191 —
+  разработка НПО «Энергомаш», а не КБХА. Для нашего экспоната РД-0109
+  готовых открытых моделей почти нет — делаем сами.
+
+2.11. Sketchfab — общий поиск «Vostok», «Lunokhod», «Soyuz», «RD-0109»
+  Ссылки:
+    https://sketchfab.com/search?q=vostok&type=models&licenses=cc-by
+    https://sketchfab.com/search?q=lunokhod&type=models&licenses=cc-by
+    https://sketchfab.com/search?q=soyuz&type=models&licenses=cc-by
+    https://sketchfab.com/search?q=rd-0109&type=models
+  Что внутри: подборки моделей по космической теме. Фильтр CC-BY/CC0
+  обязателен. Для героев используем только как референс.
+
+2.12. Wikimedia Commons — фотографии и чертежи (не 3D, но важные референсы)
+  «Восток»: https://commons.wikimedia.org/wiki/Category:Vostok_program
+  «Мир»: https://commons.wikimedia.org/wiki/Category:Mir
+  «Буран»: https://commons.wikimedia.org/wiki/Category:Buran_(spacecraft)
+  «Луноход»: https://commons.wikimedia.org/w/index.php?search=Lunokhod+1&title=Special:MediaSearch&type=image
+  Что внутри: фото музейных экспонатов, схемы, разрезы, детали.
+  Лицензии у каждого файла свои (CC BY-SA, CC0, public domain) —
+  проверять карточку. Для 3D-модели использовать как референс, не как
+  текстуру без проверки лицензии.
+
+2.13. NASA Image and Video Library
+  Ссылка: https://images.nasa.gov/
+  Что внутри: фото и видео NASA, public domain (кроме логотипов).
+  Пригодится для текстуры Земли, скафандров, стартов и фонов.
+
+
+3. ОКРУЖЕНИЕ, ТЕКСТУРЫ И ПРОПСЫ (CC0 / FREE)
+--------------------------------------------------------------------
+3.1. Poly Haven
+  Ссылка: https://polyhaven.com/
+  Что внутри: CC0 HDRIs, PBR-текстуры (металл, бетон, краска, ткань),
+  модели мебели и пропсов. Отлично для зала, но не для героев.
+  Лицензия: CC0, атрибуция не обязательна.
+
+3.2. Poly Pizza
+  Ссылка: https://poly.pizza/
+  Что внутри: около 10 600 низкополигональных моделей (Google Poly и
+  авторы Poly Pizza), формат GLB. Есть CC0 и CC-BY. Подходит для
+  ящиков, кресел, приборов, фонового реквизита. Для GLB в Unity 2021.3
+  нужен glTFast или конвертация в FBX через Blender.
+
+3.3. Kenney
+  Ссылка: https://kenney.nl/assets
+  Что внутри: CC0-наборы игровых ассетов, в том числе sci-fi props,
+  модульные панели, звуки интерфейса. Хорошо для блок-аута и UI.
+
+3.4. Quaternius
+  Ссылка: https://quaternius.com/
+  Что внутри: CC0 низкополигональные модели, в том числе космические
+  корабли, роботы, окружение. Подходит для фоновых объектов.
+
+3.5. AmbientCG
+  Ссылка: https://ambientcg.com/
+  Что внутри: CC0 PBR-текстуры (металл, бетон, полы, панели).
+  Пригодится для зала и постаментов.
+
+
+4. ЧТО ИМЕННО БРАТЬ В ПРОЕКТ
+--------------------------------------------------------------------
+Для трёх обязательных экспонатов:
+  • «Восток» — только свои модели (SM_Vostok.fbx).
+  • РД-0109 — только своя модель (SM_RD0109_Engine.fbx).
+  • СК-1 — только своя модель (SM_SK1.fbx).
+  • Гид «Искра» — своя модель (SM_Guide_Iskra.fbx).
+
+Для окружения зала:
+  • NASA 3D Resources — Земля, Луна, МКС, фоновые аппараты.
+  • Poly Haven — металл, бетон, HDRIs, ящики.
+  • Poly Pizza / Kenney / Quaternius — ящики, кабели, приборы, мебель.
+  • Smithsonian 3D — референс скафандров и капсул.
+
+Для референса (не в билд):
+  • Sketchfab-модели «Востока», «Лунохода», «Мира», «Бурана».
+  • Wikimedia Commons — фото, схемы, разрезы.
+  • NASA Image Library — фото и текстуры.
+
+Технические заметки:
+  • Unity 2021.3 нативно импортирует FBX/OBJ. GLB/GLTF — только через
+    glTFast (проверить совместимость с 2021.3.16f1) или конвертировать
+    в Blender в FBX.
+  • Масштаб: 1 единица Unity = 1 метр. Перед импортом проверять
+    габариты кубом 1×1×1 м.
+  • Оси: Blender Z-up → Unity Y-up, forward -Z. Для FBX использовать
+    Forward -Z, Up Y, Apply Unit Scale.
+  • Материалы Sketchfab/Poly Pizza часто Built-in Standard — в URP
+    будут magenta. Конвертировать в Universal Render Pipeline/Lit.
+  • Лицензии: CC0 — можно; CC-BY — обязательна атрибуция; CC-BY-SA —
+    атрибуция и share-alike; NC/ND — нельзя для коммерческого/изменения.
+    Всегда сохранять ссылку, автора и лицензию в CREDITS.md.
+  • Готовые модели экспонатов не выдавать за свои: жюри снижает оценку
+    за модель до 2/4. Свои .blend, turntable и wireframe — в репозиторий.
+
+
+5. БЫСТРЫЕ ССЫЛКИ (КОПИРОВАТЬ В БРАУЗЕР)
+--------------------------------------------------------------------
+https://science.nasa.gov/3d-resources/
+https://3d.si.edu/
+https://images.nasa.gov/
+https://sketchfab.com/3d-models/vostok-1-3acfcc0b77244f2b95a0576da104d8bc
+https://sketchfab.com/3d-models/vostok-1-6dfff011b8df4b0891366aab8b6b0349
+https://sketchfab.com/3d-models/r-7-rocket-and-vostok-1-spaceship-d97adb61f2e9455e9f55107e376b8a12
+https://sketchfab.com/3d-models/lunokhod-1-3f5a5f02ad53447b9dff335e42d2469c
+https://models.spaceradar.ai/lunokhod-1
+https://sketchfab.com/search?q=mir+space+station&type=models&licenses=cc-by
+https://sketchfab.com/search?q=buran&type=models&licenses=cc-by
+https://sketchfab.com/search?q=rd-170&type=models&licenses=cc-by
+https://sketchfab.com/search?q=vostok&type=models&licenses=cc-by
+https://sketchfab.com/search?q=lunokhod&type=models&licenses=cc-by
+https://commons.wikimedia.org/wiki/Category:Vostok_program
+https://commons.wikimedia.org/wiki/Category:Mir
+https://commons.wikimedia.org/wiki/Category:Buran_(spacecraft)
+https://commons.wikimedia.org/w/index.php?search=Lunokhod+1&title=Special:MediaSearch&type=image
+https://polyhaven.com/
+https://poly.pizza/
+https://kenney.nl/assets
+https://quaternius.com/
+https://ambientcg.com/
+
+====================================================================
+КОНЕЦ ФАЙЛА
+====================================================================
