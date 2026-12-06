@@ -189,11 +189,19 @@ namespace Museum
             }
 
             if (!_assembly.RocketComplete) { Fail("ракета не собрана"); yield break; }
-            if (_assembly.assembledRocket == null || !_assembly.assembledRocket.activeSelf ||
-                _assembly.assembledRocket.GetComponentsInChildren<Renderer>().Length == 0)
+            if (_assembly.sockets == null)
             {
-                Fail("собранная ракета не появилась на стапеле");
+                Fail("нет гнёзд сборки");
                 yield break;
+            }
+            for (int i = 0; i < _assembly.sockets.Length; i++)
+            {
+                RocketPartSocket socket = _assembly.sockets[i];
+                if (socket == null || socket.installedPart == null || !socket.installedPart.activeSelf)
+                {
+                    Fail("модуль " + i + " не появился на стапеле горизонтально");
+                    yield break;
+                }
             }
             yield return TestKiosk("Room_Assembly", "Сборочный цех");
             if (_failed) yield break;

@@ -30,15 +30,6 @@ namespace Museum
 
         private void Awake()
         {
-            // In a build the modules are taken with XRGrabInteractable and
-            // installed through XRSocketInteractor. The click console remains
-            // as an editor/flat-mode fallback only.
-            if (!Application.isEditor)
-            {
-                gameObject.SetActive(false);
-                return;
-            }
-
             _interactable = GetComponent<XRSimpleInteractable>();
             _interactable.selectEntered.AddListener(OnSelected);
             _block = new MaterialPropertyBlock();

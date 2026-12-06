@@ -25,6 +25,9 @@ namespace Museum
         private void Awake()
         {
             Instance = this;
+            // The old horizontal stage assembly is the visible rocket. The
+            // vertical showcase copy is never used on the stand.
+            if (assembledRocket != null) assembledRocket.SetActive(false);
         }
 
         public void OpenPortal()
@@ -56,8 +59,6 @@ namespace Museum
                 return;
             }
 
-            // The board, counter and socket light are the local feedback here.
-            // Guide lines spoken from the foyer would not be visible in the shop.
             RefreshQuest();
             if (onProgressChanged != null) onProgressChanged.Invoke();
         }
@@ -69,18 +70,8 @@ namespace Museum
             InstalledCount = 4;
             UpdateCounter();
 
-            // The four stage proxies are only progress markers. At 4/4 they
-            // would read as a pile of parallel hulls, so swap them for one
-            // complete rocket on the stand.
-            if (sockets != null)
-            {
-                for (int i = 0; i < sockets.Length; i++)
-                {
-                    if (sockets[i] != null && sockets[i].installedPart != null)
-                        sockets[i].installedPart.SetActive(false);
-                }
-            }
-            if (assembledRocket != null) assembledRocket.SetActive(true);
+            // Keep the four installed horizontal stage proxies on the stand.
+            if (assembledRocket != null) assembledRocket.SetActive(false);
 
             if (finalButtonLabel != null) finalButtonLabel.text = "ЗАПУСК";
             if (completeAudio != null) completeAudio.Play();

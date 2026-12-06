@@ -77,9 +77,8 @@ namespace Museum
 
         private void Update()
         {
-#if UNITY_EDITOR
-            // Editor/flat fallback for the click consoles. In a build the
-            // modules are installed by XRSocketInteractor only.
+            // The physical "ЗАБРАТЬ" consoles are the primary flat/VR path.
+            // XRSocketInteractor remains an alternative for grabbed modules.
             if (_parts.Count == 0 || sockets == null) return;
 
             for (int i = 0; i < sockets.Length; i++)
@@ -96,7 +95,6 @@ namespace Museum
                     return;
                 }
             }
-#endif
         }
 
         private bool IsNear(Transform hand, Vector3 target)

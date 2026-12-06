@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 
@@ -37,8 +38,7 @@ namespace Museum
             RocketPartGrab grab = args.interactableObject.transform.GetComponent<RocketPartGrab>();
             if (grab == null || grab.partId != partId)
             {
-                // Do not let a wrong module occupy the socket; release it
-                // immediately and let the player bring the right one.
+                // Do not let a wrong module occupy the socket; release it.
                 if (_socketInteractor != null && _socketInteractor.interactionManager != null)
                     _socketInteractor.interactionManager.SelectExit(_socketInteractor, args.interactableObject);
                 return;
@@ -56,10 +56,13 @@ namespace Museum
             if (IsInstalled) return;
             IsInstalled = true;
 
-            // The stage proxies are intentionally hidden; the complete rocket is
-            // revealed by RocketAssemblyManager at 4/4. Activating each full
-            // prefab here stacked three hulls on top of each other.
-            if (installedPart != null) installedPart.SetActive(false);
+            // Old horizontal assembly: the stage proxy appears on the stand
+            // as soon as its module is installed.
+            if (installedPart != null)
+            {
+                installedPart.SetActive(true);
+                StartCoroutine(Appear());
+            }
             if (hint != null) hint.SetActive(false);
             if (socketLight != null)
             {
@@ -68,6 +71,21 @@ namespace Museum
             }
             if (installAudio != null) installAudio.Play();
             if (manager != null) manager.OnPartInstalled(this);
+        }
+
+        private IEnumerator Appear()
+        {
+            Transform t = installedPart.transform;
+            Vector3 target = t.localScale;
+            float time = 0f;
+            while (time < 0.28f)
+            {
+                time += Time.deltaTime;
+                float k = Mathf.Clamp01(time / 0.28f);
+                t.localScale = target * Mathf.Lerp(0.94f, 1f, k);
+                yield return null;
+            }
+            t.localScale = target;
         }
     }
 }
